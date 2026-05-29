@@ -1,0 +1,6 @@
+{
+  "name": "Godmark-Empaya",
+  "description": "Premium pets companion, retrofit, training, and custom pet supplies in Kumasi, Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
