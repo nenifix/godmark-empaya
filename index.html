@@ -4,6 +4,28 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Godmark-Empaya | Premium Pets & Canine Services</title>
+    <script>
+      // Sandboxed iframe fetch property-override initializer
+      (function() {
+        try {
+          const originalFetch = window.fetch;
+          let customFetch = originalFetch;
+          const patchTarget = (typeof globalThis !== 'undefined') ? globalThis : window;
+          Object.defineProperty(patchTarget, 'fetch', {
+            get() {
+              return customFetch;
+            },
+            set(value) {
+              customFetch = value;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          console.warn('Sandbox fetch patch ignored:', e);
+        }
+      })();
+    </script>
   </head>
   <body class="bg-[#fcf9f8] text-[#1c1b1b]">
     <div id="root"></div>
